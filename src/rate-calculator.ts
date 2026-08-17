@@ -4,5 +4,5 @@ import _ from "lodash";
 
 export function calculateRate(baseCents: number, surchargePercent: number): number {
   const surcharge = baseCents * (surchargePercent / 100);
-  return Math.floor(baseCents + surcharge);
+  return Math.round(baseCents + surcharge);
 }
