@@ -1,0 +1,6 @@
+{
+  "name": "brightwell-tools",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node tests/rate-calculator.test.js" }
+}
